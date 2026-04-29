@@ -127,7 +127,7 @@ All solutions must be placed in a single file named `solutions.ts`.
     * *Correct:* `'Name: John Doe, Age: 30'`
     * *Incorrect:* `'name: John Doe, age: 30'`
 * **Clean Code:** Use meaningful variable and class names.
-* **No Noise:** * Do **not** include "Problem 1" style comments.
+* **No Noise:** * Do **not** include unnecessary comments.
 * Do **not** include any `console.log` statements; return the values instead.
 
 ---
