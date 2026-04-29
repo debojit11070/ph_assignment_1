@@ -101,7 +101,7 @@ getIntersection([1, 2, 3, 4, 5], [3, 4, 5, 6, 7])
 
 ---
 
-## Blog Writing (Choose any two -> 10 Marks)
+## Blog Writing (Choose any two: 10 Marks)
 
 Write an impactful and technically sound blog post covering **two** of the following topics. Your blog should be clear, concise, and include code examples where necessary to illustrate your points.
 
@@ -137,7 +137,7 @@ All solutions must be placed in a single file named `solutions.ts`.
 Submit each blog post in its own Markdown file:
 * **Format:** Use a separate Markdown (`.md`) file for each blog (e.g., `blog-1.md`, `blog-2.md`).
 * **Structure:** Each post should have a clear **Title**, an **Introduction**, **Body Paragraphs** with code snippets, and a **Conclusion**.
-* **Language:** Write in simple, professional English.
+* **Language:** English/Bangla.
 * **Clarity:** Use proper Markdown headers and code blocks to make the post readable.
   
 ---
